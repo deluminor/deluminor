@@ -1,8 +1,8 @@
 [![Header](https://ekopcha.vercel.app/banner.svg "Header")](#)
 
 <p align="center">
-  <strong>Senior Software Engineer</strong><br/>
-  Web, Mobile & Desktop Engineering · AI Agent Harnesses & Multi-Agent Systems
+  <strong>Senior Full-Stack Software Engineer</strong><br/>
+  AI Agent Infrastructure & Multi-Agent Systems
 </p>
 
 I'm a Senior Software Engineer with 7+ years of production experience building web, mobile, and desktop products across fintech, blockchain, and other business domains.
