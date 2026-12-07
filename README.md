@@ -5,7 +5,7 @@
   AI Agent Infrastructure & Multi-Agent Systems
 </p>
 
-I'm a Senior Software Engineer with 7+ years of production experience building web, mobile, and desktop products across fintech, blockchain, and other business domains.
+I'm a Senior Software Engineer with 8+ years of production experience building web, mobile, and desktop products across fintech, blockchain, and other business domains.
 
 I work across product and platform layers — from user-facing applications to security-critical backend integrations, APIs, and cryptographic SDKs. My focus is on clear architectural boundaries, security by design, and systems that remain maintainable as they grow.
 
