@@ -1,15 +1,8 @@
 [![Header](https://ekopcha.vercel.app/banner.svg "Header")](#)
 
 <p align="center">
-  <strong>Senior Full-Stack Software Engineer</strong><br/>
   AI Agent Infrastructure & Multi-Agent Systems
 </p>
-
-I'm a Senior Software Engineer with 8+ years of production experience building web, mobile, and desktop products across fintech, blockchain, and other business domains.
-
-I work across product and platform layers — from user-facing applications to security-critical backend integrations, APIs, and cryptographic SDKs. My focus is on clear architectural boundaries, security by design, and systems that remain maintainable as they grow.
-
----
 
 ### 💡 Core Expertise
 
