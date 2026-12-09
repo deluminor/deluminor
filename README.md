@@ -1,9 +1,5 @@
 [![Header](https://ekopcha.vercel.app/banner.svg "Header")](#)
 
-<p align="center">
-  AI Agent Infrastructure & Multi-Agent Systems
-</p>
-
 ### 💡 Core Expertise
 
 - **Software Engineering & Architecture** — system design, modular architecture, API contracts, and maintainable codebases.
